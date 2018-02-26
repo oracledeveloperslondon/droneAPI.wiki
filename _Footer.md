@@ -1,0 +1,2 @@
+Apiary - Drone API Doc - [https://dronedevmeetup.docs.apiary.io/](https://dronedevmeetup.docs.apiary.io/)
+Dev Meetup Site - [https://www.meetup.com/Oracle-Developer-Meetup-London](https://www.meetup.com/Oracle-Developer-Meetup-London)
