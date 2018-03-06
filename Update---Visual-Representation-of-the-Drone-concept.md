@@ -1,4 +1,4 @@
-The following images show the visdual representation / architecture of the Drones with APIs concept.
+The following images show the visual representation / architecture of the Drones with APIs concept.
 
 ![](https://github.com/oracledeveloperslondon/droneAPI/blob/master/docs/Slide2.JPG)
 
